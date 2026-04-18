@@ -1,0 +1,16 @@
+{
+  "name": "@repo/types",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    "./src/*": "./src/*.ts"
+  },
+  "scripts": {
+    "type-check": "tsc --noEmit",
+    "lint": "eslint . --max-warnings 0"
+  },
+  "devDependencies": {
+    "@repo/config": "workspace:*",
+    "typescript": "^5.8.3"
+  }
+}
